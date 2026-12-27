@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <rect width="1080" height="1350" fill="#F5F1E8"/>
+  <path d="M0 0H1080V34H0Z" fill="#176B57"/>
+  <circle cx="1000" cy="100" r="170" fill="#DDE9D7" opacity=".8"/>
+  <circle cx="1010" cy="112" r="110" fill="none" stroke="#176B57" stroke-width="3" opacity=".35"/>
+  <text x="72" y="112" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="4" fill="#176B57">WARISAN BUDAYA SUMEDANG</text>
+  <text x="72" y="235" font-family="Arial,sans-serif" font-size="58" font-weight="700" fill="#172B3A">Ada juga nama lainnya</text>
+  <text x="72" y="310" font-family="Arial,sans-serif" font-size="27" fill="#60717A">Dua nama lain dan satu penetapan terbaru yang disorot.</text>
+  <path d="M72 365H1008" stroke="#C58B3C" stroke-width="5"/>
+  <g>
+      <rect x="72" y="455" width="936" height="174" rx="22" fill="#FFFFFF" stroke="#D9DFD8" stroke-width="2"/>
+      <circle cx="142" cy="542" r="42" fill="#DDE9D7"/>
+      <text x="142" y="555" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#176B57">01</text>
+      <text x="210" y="533" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172B3A">Kurupuk Bangreng</text>
+      <text x="210" y="577" font-family="Arial,sans-serif" font-size="23" fill="#60717A">Salah satu karya budaya Sumedang.</text>
+    </g><g>
+      <rect x="72" y="665" width="936" height="174" rx="22" fill="#FFFFFF" stroke="#D9DFD8" stroke-width="2"/>
+      <circle cx="142" cy="752" r="42" fill="#DDE9D7"/>
+      <text x="142" y="765" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#176B57">02</text>
+      <text x="210" y="743" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172B3A">Pusaka Kasumedangan Tajilarang</text>
+      <text x="210" y="787" font-family="Arial,sans-serif" font-size="23" fill="#60717A">Warisan yang berkaitan dengan pusaka Kasumedangan.</text>
+    </g><g>
+      <rect x="72" y="875" width="936" height="174" rx="22" fill="#FFFFFF" stroke="#D9DFD8" stroke-width="2"/>
+      <circle cx="142" cy="962" r="42" fill="#DDE9D7"/>
+      <text x="142" y="975" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#176B57">03</text>
+      <text x="210" y="953" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172B3A">Tari Cikeruh</text>
+      <text x="210" y="997" font-family="Arial,sans-serif" font-size="23" fill="#60717A">Disebut sebagai penetapan WBTB terbaru dalam publikasi 26 Desember 2026.</text>
+    </g>
+  <text x="72" y="1270" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#176B57">SUMEDANG.SPACE  •  STAY CURIOUS, STAY LOCAL</text>
+  <text x="1008" y="1270" text-anchor="end" font-family="Arial,sans-serif" font-size="22" fill="#60717A">4/5</text>
+  </svg>
