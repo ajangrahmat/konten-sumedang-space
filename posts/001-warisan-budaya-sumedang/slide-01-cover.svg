@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <rect width="1080" height="1350" fill="#F5F1E8"/><rect width="1080" height="34" fill="#176B57"/>
+  <circle cx="850" cy="490" r="300" fill="#DDE9D7"/><circle cx="850" cy="490" r="220" fill="none" stroke="#176B57" stroke-width="4" opacity=".45"/>
+  <path d="M670 490c80-100 150-100 230 0s150 100 230 0" fill="none" stroke="#C58B3C" stroke-width="12" stroke-linecap="round"/>
+  <text x="72" y="125" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="5" fill="#176B57">SUMEDANG.SPACE</text>
+  <text x="72" y="340" font-family="Arial,sans-serif" font-size="74" font-weight="700" fill="#172B3A">Sumedang</text>
+  <text x="72" y="430" font-family="Arial,sans-serif" font-size="74" font-weight="700" fill="#172B3A">Punya Banyak</text>
+  <text x="72" y="520" font-family="Arial,sans-serif" font-size="74" font-weight="700" fill="#176B57">Warisan Budaya</text>
+  <text x="72" y="625" font-family="Arial,sans-serif" font-size="30" fill="#60717A">Kenali 9 karya budaya yang disebut</text>
+  <text x="72" y="670" font-family="Arial,sans-serif" font-size="30" fill="#60717A">dalam publikasi Pemkab Sumedang.</text>
+  <rect x="72" y="790" width="400" height="74" rx="37" fill="#176B57"/><text x="272" y="838" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">GESER UNTUK KENALAN →</text>
+  <text x="72" y="1270" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#176B57">STAY CURIOUS, STAY LOCAL</text><text x="1008" y="1270" text-anchor="end" font-family="Arial,sans-serif" font-size="22" fill="#60717A">1/5</text></svg>
